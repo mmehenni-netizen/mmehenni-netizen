@@ -1,34 +1,38 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1930,50:1e3a8a,100:93c5fd&height=190&section=header&text=Mohamed%20Mehenni&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Mobile%20App%20Developer%20%7C%20ML%20%26%20DL%20%7C%20LLMs%20%26%20AI%20Agents&descSize=17&descAlignY=60" width="100%" />
+<img src="https://github.com/mmehenni-netizen.png?size=240" width="130" alt="Mohamed Mehenni" />
 
-<!-- PROFILE CARD -->
-<table>
-  <tr>
-    <td align="center" width="260">
-      <br/>
-      <img src="https://github.com/mmehenni-netizen.png?size=400" width="210" alt="Mohamed Mehenni" />
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-      <br/><br/>
-    </td>
-    <td width="480">
-      <code>&lt; hello_world /&gt;</code>
-      <h1>Mohamed<br/>Mehenni</h1>
-      <b>Mobile App Developer</b><br/>
-      Flutter × AI × LLMs
-      <br/><br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=900&color=60A5FA&vCenter=true&width=420&height=26&lines=app+%3D+Flutter()+%2B+AI_Agent();Building+mobile+apps+with+Flutter;Exploring+LLMs%2C+RAG+%26+AI+Agents" alt="typing" />
-      <br/>
-      <img src="https://img.shields.io/badge/Flutter-1d4ed8?style=flat-square" />
-      <img src="https://img.shields.io/badge/Python-1e40af?style=flat-square" />
-      <img src="https://img.shields.io/badge/AI-1e3a8a?style=flat-square" />
-      <img src="https://img.shields.io/badge/LLMs_·_RAG-172554?style=flat-square" />
-      <br/><br/>
-      <sub>CS Student · Algeria · Kodikos Hackathon</sub>
-    </td>
-  </tr>
-</table>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=60A5FA&background=0A193000&center=true&vCenter=true&width=640&height=50&lines=Mohamed+Mehenni;Mobile+App+Developer;Flutter+%C3%97+AI+%C3%97+LLMs" alt="Mohamed Mehenni" />
+
+<div align="left">
+
+```dart
+class MohamedMehenni extends StatelessWidget {
+  final role     = "Mobile App Developer";
+  final location = "Algeria";
+  final stack    = ["Flutter", "Python", "AI", "LLMs"];
+  final status   = "CS Student · Kodikos Hackathon";
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      color: Colors.indigo.shade900,
+      child: Column(
+        children: [
+          CircleAvatar(backgroundImage: NetworkImage("github.com/mmehenni-netizen.png")),
+          Text("Mohamed Mehenni", style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold)),
+          Text(role),
+          Text("Flutter × AI × LLMs"),
+          Wrap(children: stack.map((s) => Chip(label: Text(s))).toList()),
+          Text(status),
+        ],
+      ),
+    );
+  }
+}
+```
+
+</div>
 
 ![Role](https://img.shields.io/badge/Role-Mobile_Developer-1e3a8a?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-AI_%2F_ML-3b82f6?style=for-the-badge)
@@ -253,7 +257,5 @@ Modernizes restaurant menu management and customer experience.
 <div align="center">
 
 *"From building mobile applications to exploring intelligent systems — always learning, building, and experimenting."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93c5fd,50:1e3a8a,100:0a1930&height=100&section=footer" width="100%" />
 
 </div>

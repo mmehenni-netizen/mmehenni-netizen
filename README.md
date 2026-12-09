@@ -1,13 +1,34 @@
 <div align="center">
 
-<img src="profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1930,50:1e3a8a,100:93c5fd&height=190&section=header&text=Mohamed%20Mehenni&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Mobile%20App%20Developer%20%7C%20ML%20%26%20DL%20%7C%20LLMs%20%26%20AI%20Agents&descSize=17&descAlignY=60" width="100%" />
 
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=93c5fd&center=true&vCenter=true&width=640&lines=Building+mobile+apps+with+Flutter;Training+ML+%26+Deep+Learning+models;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+ideas+into+working+products" alt="Typing SVG" />
-</a>
-
-<br/>
+<!-- PROFILE CARD -->
+<table>
+  <tr>
+    <td align="center" width="260">
+      <br/>
+      <img src="https://github.com/mmehenni-netizen.png?size=400" width="210" alt="Mohamed Mehenni" />
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+      <br/><br/>
+    </td>
+    <td width="480">
+      <code>&lt; hello_world /&gt;</code>
+      <h1>Mohamed<br/>Mehenni</h1>
+      <b>Mobile App Developer</b><br/>
+      Flutter × AI × LLMs
+      <br/><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=900&color=60A5FA&vCenter=true&width=420&height=26&lines=app+%3D+Flutter()+%2B+AI_Agent();Building+mobile+apps+with+Flutter;Exploring+LLMs%2C+RAG+%26+AI+Agents" alt="typing" />
+      <br/>
+      <img src="https://img.shields.io/badge/Flutter-1d4ed8?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python-1e40af?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI-1e3a8a?style=flat-square" />
+      <img src="https://img.shields.io/badge/LLMs_·_RAG-172554?style=flat-square" />
+      <br/><br/>
+      <sub>CS Student · Algeria · Kodikos Hackathon</sub>
+    </td>
+  </tr>
+</table>
 
 ![Role](https://img.shields.io/badge/Role-Mobile_Developer-1e3a8a?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-AI_%2F_ML-3b82f6?style=for-the-badge)
@@ -28,30 +49,47 @@
 
 ## ✦ About Me
 
-I'm **Mohamed Mehenni**, a **Mobile App Developer** and Computer Science student in Algeria, passionate about building applications and exploring how Artificial Intelligence can solve real-world problems.
+```js
+// hello, world
+const mohamed = {
+  role: "Mobile App Developer",
+  location: "Algeria",
+  studying: "Computer Science",
 
-My journey started with programming fundamentals and mobile development, then expanded into **Machine Learning, Deep Learning, and Large Language Models**. I enjoy moving beyond theory by building practical projects and turning ideas into working products.
+  building: [
+    "Flutter Mobile Apps",
+    "AI & ML Systems",
+    "LLM Agents & RAG"
+  ],
 
-```python
-class MohamedMehenni:
-    role     = "Mobile App Developer"
-    studying = "Computer Science @ Algeria"
-    focus    = ["Flutter", "Machine Learning", "LLMs", "AI Agents"]
-    currently_learning = ["PyTorch", "RAG", "Agent Workflows", "Node.js"]
-    goal     = "Build intelligent apps that solve real problems"
+  learning: [
+    "Machine Learning",
+    "Deep Learning (PyTorch)",
+    "AI Agents & Tool Calling",
+    "Node.js & MongoDB"
+  ],
+
+  tech: {
+    mobile:  ["Flutter", "Dart", "Firebase"],
+    ai:      ["Python", "PyTorch", "TensorFlow"],
+    backend: ["Node.js", "Express", "MongoDB"]
+  },
+
+  goal: "Build intelligent apps that solve real problems"
+};
+
+// always learning, building, experimenting
 ```
 
 ---
 
 ## 📱 Flutter × 🤖 AI
 
-<div align="center">
-
-| | |
-| :-- | :-- |
-| **What I build** | Cross-platform mobile apps with clean, fast UI |
-| **What I add** | AI features: computer vision, LLMs, RAG and agents |
-| **Goal** | Intelligent apps that solve real problems |
+<table>
+  <tr><td><b>What I build</b></td><td>Cross-platform mobile apps with clean, fast UI</td></tr>
+  <tr><td><b>What I add</b></td><td>AI features: computer vision, LLMs, RAG and agents</td></tr>
+  <tr><td><b>Goal</b></td><td>Intelligent apps that solve real problems</td></tr>
+</table>
 
 ```dart
 // Where Flutter meets AI
@@ -60,8 +98,6 @@ Future<String> askAgent(String question) async {
   return reply.text;
 }
 ```
-
-</div>
 
 ---
 
@@ -221,14 +257,3 @@ Modernizes restaurant menu management and customer experience.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:93c5fd,50:1e3a8a,100:0a1930&height=100&section=footer" width="100%" />
 
 </div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:AFA9EC,50:534AB7,100:26215C&height=100&section=footer" />
-
-*"I combine design + development to build products that are not just functional, but enjoyable to use."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=mmehenni-netizen&color=534AB7&style=flat-square&label=Profile+Views)
-
-</div>
-

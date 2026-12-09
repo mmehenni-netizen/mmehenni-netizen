@@ -1,119 +1,200 @@
-
 <div align="center">
 
-<img src="https://github.com/mmehenni-netizen.png" width="120" style="border-radius:50%;" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1930,50:1e3a8a,100:93c5fd&height=190&section=header&text=Mohamed%20Mehenni&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Mobile%20App%20Developer%20%7C%20ML%20%26%20DL%20%7C%20LLMs%20%26%20AI%20Agents&descSize=17&descAlignY=60" width="100%" />
 
-<h1>Mohamed Mehenni</h1>
-
-<p><b>Junior Flutter Developer & UI/UX Designer</b></p>
+<img src="assets/profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
 
 <br/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=7F77DD&center=true&vCenter=true&width=500&lines=Flutter+Developer+%F0%9F%93%B1;UI%2FUX+Designer+%F0%9F%8E%A8;Architecture+Student+%F0%9F%8E%93;Building+apps+people+love+%E2%9C%A8)
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=93c5fd&center=true&vCenter=true&width=640&lines=Building+mobile+apps+with+Flutter;Training+ML+%26+Deep+Learning+models;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+ideas+into+working+products" alt="Typing SVG" />
+</a>
 
 <br/>
 
-[![Open to Opportunities](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Opportunities-26215C?style=for-the-badge&labelColor=534AB7&color=26215C)](mailto:mehennimohamed095@gmail.com)
-&nbsp;
-[![Algeria](https://img.shields.io/badge/🌍%20Algeria-26215C?style=for-the-badge&color=26215C)](https://github.com/mmehenni-netizen)
-&nbsp;
-[![Junior Dev](https://img.shields.io/badge/Junior%20Developer-534AB7?style=for-the-badge&color=534AB7)](https://github.com/mmehenni-netizen)
+![Role](https://img.shields.io/badge/Role-Mobile_Developer-1e3a8a?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-AI_%2F_ML-3b82f6?style=for-the-badge)
+![Mindset](https://img.shields.io/badge/Mindset-Build_%2B_Learn-0a1930?style=for-the-badge)
+![Location](https://img.shields.io/badge/Algeria-DZ-93c5fd?style=for-the-badge&labelColor=1b1b2f)
+
+<br/>
+
+<a href="https://github.com/mmehenni-netizen"><img src="https://img.shields.io/badge/GitHub-mmehenni--netizen-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=mmehenni-netizen&label=Profile%20views&color=1e3a8a&style=flat-square" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+## ✦ About Me
 
-I'm a passionate **Flutter developer** and **UI/UX designer** who loves building modern mobile applications with a strong focus on real user experience.
+I'm **Mohamed Mehenni**, a **Mobile App Developer** and Computer Science student in Algeria, passionate about building applications and exploring how Artificial Intelligence can solve real-world problems.
 
-Started with **algorithms and Pascal** — now building real-world apps that solve real problems.  
-I believe in combining **design + development** to create products that are not just functional, but enjoyable to use.
+My journey started with programming fundamentals and mobile development, then expanded into **Machine Learning, Deep Learning, and Large Language Models**. I enjoy moving beyond theory by building practical projects and turning ideas into working products.
 
-- 📱 Mobile development with **Flutter & Dart**
-- 🎨 UI/UX design using **Figma**
-- 🌐 Currently learning **backend with Node.js**
-- 🎓 Computer Science student in **Algeria**
-- ⚡ Fun fact: My architecture background makes me think in **structure, space & user flow**
+```python
+class MohamedMehenni:
+    role     = "Mobile App Developer"
+    studying = "Computer Science @ Algeria"
+    focus    = ["Flutter", "Machine Learning", "LLMs", "AI Agents"]
+    currently_learning = ["PyTorch", "RAG", "Agent Workflows", "Node.js"]
+    goal     = "Build intelligent apps that solve real problems"
+```
+
+---
+
+## 📱 Flutter × 🤖 AI
+
+<div align="center">
+
+| | |
+| :-- | :-- |
+| **What I build** | Cross-platform mobile apps with clean, fast UI |
+| **What I add** | AI features: computer vision, LLMs, RAG and agents |
+| **Goal** | Intelligent apps that solve real problems |
+
+```dart
+// Where Flutter meets AI
+Future<String> askAgent(String question) async {
+  final reply = await aiAgent.run(question);
+  return reply.text;
+}
+```
+
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+### 📱 Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio&theme=dark" />
+</p>
 
-### 🎨 Design & Frontend
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 🤖 Machine Learning & Deep Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,numpy,pandas,opencv&theme=dark" />
+</p>
 
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+### 🧠 LLMs & Generative AI
+<p>
+  <img src="https://img.shields.io/badge/LLMs-1e3a8a?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-3b82f6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Agents-0a1930?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+</p>
 
-### 🌐 Backend (Learning)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+### 🌐 Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" />
+</p>
 
-### 🔧 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+### 🔧 Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux&theme=dark" />
+</p>
 
 ---
 
-## 📱 Projects
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🦷 Cephalo AI
+**Orthodontic AI Analysis** · *Kodikos Hackathon*
+
+AI-powered software that analyzes lateral cephalometric radiographs and detects landmarks.
+
+- 🩻 Radiograph analysis
+- 🎯 Landmark detection with AI
+- 📊 Orthodontic reports
+- 🔄 Upload → Analyze → Review → Save
+
+![CV](https://img.shields.io/badge/Computer_Vision-1e3a8a?style=flat-square)
+![DL](https://img.shields.io/badge/Deep_Learning-3b82f6?style=flat-square)
+![Medical](https://img.shields.io/badge/Medical_AI-0a1930?style=flat-square)
+
+    </td>
+    <td width="50%" valign="top">
+
+### 🔐 CyberLens
+**Cybersecurity Platform** · *Hackathon*
+
+A mobile-first platform that makes cybersecurity visibility easy for non-technical users.
+
+- 🔍 Simplifies security information
+- 📊 Clear visual insights
+- 📱 Accessible mobile experience
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Security](https://img.shields.io/badge/Cybersecurity-1e3a8a?style=flat-square)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### 🛍️ Elbess
-> Multi-store clothing shopping app for local businesses in Algeria
+**Local Fashion Marketplace**
+
+A multi-store clothing platform connecting local businesses with customers in Algeria.
+
+- 🛒 Customer app for local stores
+- 📊 Seller dashboard
+- 👗 Virtual try-on concept
+- 🤝 Promotes local commerce
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-- 🛒 Customer mobile app for browsing local stores
-- 📊 Seller dashboard for managing products
-- 👗 Virtual try-on concept
-- 🤝 Focus on trust & supporting local commerce
+    </td>
+    <td width="50%" valign="top">
+
+### 🍽️ Digital Menu System
+**Restaurant Menu Solution**
+
+Modernizes restaurant menu management and customer experience.
+
+- 📱 Digital menu access
+- 🍔 Organized categories
+- ⚡ Simpler than paper menus
+
+![Mobile](https://img.shields.io/badge/Mobile_Development-1e3a8a?style=flat-square)
+![Digital](https://img.shields.io/badge/Digital_Solutions-3b82f6?style=flat-square)
+
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🔐 CyberLens
-> Mobile-first cybersecurity visibility platform — built at a hackathon
+## 🧠 Currently Learning
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Hackathon](https://img.shields.io/badge/Hackathon-534AB7?style=flat-square&logoColor=white)
-
-- 🏆 Built during a competitive hackathon
-- 👥 Designed for non-technical users
-- 🔍 Simplifies cybersecurity into clear visual insights
-- 📱 Mobile-first experience
-
----
-
-## 📈 Currently Learning
-
-| Skill | Progress |
-|-------|----------|
-| Node.js & Express | 🟣🟣🟣⬜⬜ |
-| System Design | 🟣🟣⬜⬜⬜ |
-| Clean Architecture | 🟣🟣🟣⬜⬜ |
-| UI/UX Advanced | 🟣🟣🟣🟣⬜ |
+| Area | Topics |
+| :-- | :-- |
+| 🧮 Machine Learning | Algorithms, Model Evaluation, Hyperparameter Tuning |
+| 🧬 Deep Learning | Neural Networks, CNNs, PyTorch |
+| 💬 LLMs | Tokenization, Embeddings, Transformers |
+| 🔎 RAG | Keyword Search, BM25, Embedding Models, Retrieval |
+| 🤖 AI Agents | Agent Architecture, Tool Calling, Workflows |
+| ⚙️ Backend | Node.js, Express, MongoDB |
 
 ---
 
 ## 🎯 Goals
 
-- [ ] Become a **full-stack developer**
-- [ ] Build **impactful startup-level apps**
-- [ ] Master **product design + development**
-- [ ] Ship apps to **Google Play Store**
-- [ ] Contribute to **open source**
+- [ ] Become a skilled **AI Engineer**
+- [ ] Build practical **LLM-powered applications**
+- [ ] Develop and deploy intelligent **AI Agents**
+- [ ] Combine **Machine Learning** with real-world apps
+- [ ] Build impactful products and contribute to **open source**
 
 ---
 
@@ -121,31 +202,28 @@ I believe in combining **design + development** to create products that are not 
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=mmehenni-netizen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F77DD&icon_color=AFA9EC&text_color=CECBF6" />
-&nbsp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmehenni-netizen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F77DD&text_color=CECBF6" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mmehenni-netizen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=93c5fd&text_color=dbeafe" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmehenni-netizen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b82f6&text_color=dbeafe" />
 
 <br/><br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=mmehenni-netizen&theme=tokyonight&hide_border=true&background=0d1117&stroke=534AB7&ring=7F77DD&fire=AFA9EC&currStreakLabel=CECBF6)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mmehenni-netizen&theme=tokyonight&hide_border=true&background=0d1117&ring=3b82f6&fire=93c5fd&currStreakLabel=dbeafe" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=mmehenni-netizen&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" />
 
 </div>
 
 ---
-
-## 📫 Contact Me
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-mehennimohamed095%40gmail.com-534AB7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehennimohamed095@gmail.com)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-mmehenni--netizen-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mmehenni-netizen)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Mehenni-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-mehenni)
+*"From building mobile applications to exploring intelligent systems — always learning, building, and experimenting."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93c5fd,50:1e3a8a,100:0a1930&height=100&section=footer" width="100%" />
 
 </div>
-
----
 
 <div align="center">
 

@@ -1,8 +1,7 @@
 <div align="center">
 
 <img src="profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
-<img src="https://raw.githubusercontent.com/mmehenni-netizen/mmehenni-netizen/main/assets/profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
-<br/>
+
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=93c5fd&center=true&vCenter=true&width=640&lines=Building+mobile+apps+with+Flutter;Training+ML+%26+Deep+Learning+models;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+ideas+into+working+products" alt="Typing SVG" />

@@ -2,7 +2,7 @@
 
 <img src="https://github.com/mmehenni-netizen.png?size=240" width="130" alt="Mohamed Mehenni" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=60A5FA&background=0A193000&center=true&vCenter=true&width=640&height=50&lines=Mohamed+Mehenni;Mobile+App+Developer;Flutter+%C3%97+AI+%C3%97+LLMs" alt="Mohamed Mehenni" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=60A5FA&background=0A193000&center=true&vCenter=true&width=640&height=50&lines=Mohamed+Mehenni;Mobile+App+Developer;Flutter+%C3%97+ML+%C3%97+DL" alt="Mohamed Mehenni" />
 
 <div align="left">
 
@@ -10,7 +10,7 @@
 class MohamedMehenni extends StatelessWidget {
   final role     = "Mobile App Developer";
   final location = "Algeria";
-  final stack    = ["Flutter", "Python", "AI", "LLMs"];
+  final stack    = ["Flutter", "Python", "ML", "DL"];
   final status   = "CS Student · Kodikos Hackathon";
 
   @override
@@ -22,7 +22,7 @@ class MohamedMehenni extends StatelessWidget {
           CircleAvatar(backgroundImage: NetworkImage("github.com/mmehenni-netizen.png")),
           Text("Mohamed Mehenni", style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold)),
           Text(role),
-          Text("Flutter × AI × LLMs"),
+          Text("Flutter × ML × DL"),
           Wrap(children: stack.map((s) => Chip(label: Text(s))).toList()),
           Text(status),
         ],
@@ -53,6 +53,8 @@ class MohamedMehenni extends StatelessWidget {
 
 ## ✦ About Me
 
+I'm a **Mobile App Developer** and Computer Science student in Algeria. I build with Flutter and know **Machine Learning and Deep Learning**. Right now I'm studying **LLMs and RAG**, and I'm interested in **AI agents**.
+
 ```js
 // hello, world
 const mohamed = {
@@ -62,21 +64,22 @@ const mohamed = {
 
   building: [
     "Flutter Mobile Apps",
-    "AI & ML Systems",
-    "LLM Agents & RAG"
+    "Machine Learning & Deep Learning Models",
+    "AI-powered Apps"
   ],
 
-  learning: [
-    "Machine Learning",
-    "Deep Learning (PyTorch)",
-    "AI Agents & Tool Calling",
-    "Node.js & MongoDB"
+  knows: ["Machine Learning", "Deep Learning"],
+
+  learningNow: [
+    "LLMs",
+    "RAG"
   ],
+
+  interestedIn: ["AI Agents"],
 
   tech: {
-    mobile:  ["Flutter", "Dart", "Firebase"],
-    ai:      ["Python", "PyTorch", "TensorFlow"],
-    backend: ["Node.js", "Express", "MongoDB"]
+    mobile: ["Flutter", "Dart", "Firebase"],
+    ai:     ["Python", "PyTorch", "TensorFlow"]
   },
 
   goal: "Build intelligent apps that solve real problems"
@@ -91,15 +94,16 @@ const mohamed = {
 
 <table>
   <tr><td><b>What I build</b></td><td>Cross-platform mobile apps with clean, fast UI</td></tr>
-  <tr><td><b>What I add</b></td><td>AI features: computer vision, LLMs, RAG and agents</td></tr>
+  <tr><td><b>What I add</b></td><td>AI features: machine learning, deep learning and computer vision</td></tr>
+  <tr><td><b>Exploring</b></td><td>LLMs and RAG, with a growing interest in AI agents</td></tr>
   <tr><td><b>Goal</b></td><td>Intelligent apps that solve real problems</td></tr>
 </table>
 
 ```dart
 // Where Flutter meets AI
-Future<String> askAgent(String question) async {
-  final reply = await aiAgent.run(question);
-  return reply.text;
+Future<String> predict(File image) async {
+  final result = await model.run(image);
+  return result.label;
 }
 ```
 
@@ -117,18 +121,11 @@ Future<String> askAgent(String question) async {
   <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,numpy,pandas,opencv&theme=dark" />
 </p>
 
-### 🧠 LLMs & Generative AI
+### 🔭 Currently Exploring
 <p>
-  <img src="https://img.shields.io/badge/LLMs-1e3a8a?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-1e3a8a?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RAG-3b82f6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-0a1930?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-</p>
-
-### 🌐 Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" />
+  <img src="https://img.shields.io/badge/AI_Agents_(interested)-0a1930?style=for-the-badge" />
 </p>
 
 ### 🔧 Tools & Technologies
@@ -216,12 +213,9 @@ Modernizes restaurant menu management and customer experience.
 
 | Area | Topics |
 | :-- | :-- |
-| 🧮 Machine Learning | Algorithms, Model Evaluation, Hyperparameter Tuning |
-| 🧬 Deep Learning | Neural Networks, CNNs, PyTorch |
 | 💬 LLMs | Tokenization, Embeddings, Transformers |
 | 🔎 RAG | Keyword Search, BM25, Embedding Models, Retrieval |
-| 🤖 AI Agents | Agent Architecture, Tool Calling, Workflows |
-| ⚙️ Backend | Node.js, Express, MongoDB |
+| 🤖 AI Agents *(interested)* | Agent Architecture, Tool Calling, Workflows |
 
 ---
 

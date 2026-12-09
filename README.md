@@ -1,8 +1,15 @@
 <div align="center">
 
-<img src="profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
+<img src="https://github.com/mmehenni-netizen.png?size=400" width="200" alt="Mohamed Mehenni" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=640&height=40&lines=Building+mobile+apps+with+Flutter;Training+ML+and+Deep+Learning+models;Studying+LLMs+and+RAG;Interested+in+AI+Agents" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=1500&color=93C5FD&background=0A1F4A&center=true&vCenter=true&width=760&height=34&repeat=true&lines=%3C+hello_world+%2F%3E" alt="< hello_world />" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=48&duration=2500&pause=1500&color=FFFFFF&background=0A1F4A&center=true&vCenter=true&width=760&height=66&repeat=true&lines=Mohamed" alt="Mohamed" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=48&duration=2500&pause=1500&color=60A5FA&background=0A1F4A&center=true&vCenter=true&width=760&height=66&repeat=true&lines=Mehenni" alt="Mehenni" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1500&color=DBEAFE&background=0A1F4A&center=true&vCenter=true&width=760&height=40&repeat=true&lines=Mobile+App+Developer" alt="Mobile App Developer" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=1500&color=93C5FD&background=0A1F4A&center=true&vCenter=true&width=760&height=30&repeat=true&lines=Flutter+%C3%97+ML+%C3%97+DL" alt="Flutter × ML × DL" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1500&color=BFDBFE&background=0B2150&center=true&vCenter=true&width=760&height=54&repeat=true&lines=app+%3D+Flutter%28%29+%2B+ML_Model%28%29" alt="app = Flutter() + ML_Model()" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=1500&color=60A5FA&background=0A1F4A&center=true&vCenter=true&width=760&height=44&repeat=true&lines=Flutter++%C2%B7++Python++%C2%B7++ML++%C2%B7++DL" alt="Flutter  ·  Python  ·  ML  ·  DL" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=1500&color=7DA2E0&background=0A1F4A&center=true&vCenter=true&width=760&height=40&repeat=true&lines=CS+Student+%C2%B7+Algeria+%C2%B7+Kodikos+Hackathon" alt="CS Student · Algeria · Kodikos Hackathon" />
 
 ![Role](https://img.shields.io/badge/Role-Mobile_Developer-1e3a8a?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-AI_%2F_ML-3b82f6?style=for-the-badge)

@@ -1,38 +1,8 @@
 <div align="center">
 
-<img src="https://github.com/mmehenni-netizen.png?size=240" width="130" alt="Mohamed Mehenni" />
+<img src="profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=900&color=60A5FA&background=0A193000&center=true&vCenter=true&width=640&height=50&lines=Mohamed+Mehenni;Mobile+App+Developer;Flutter+%C3%97+ML+%C3%97+DL" alt="Mohamed Mehenni" />
-
-<div align="left">
-
-```dart
-class MohamedMehenni extends StatelessWidget {
-  final role     = "Mobile App Developer";
-  final location = "Algeria";
-  final stack    = ["Flutter", "Python", "ML", "DL"];
-  final status   = "CS Student · Kodikos Hackathon";
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      color: Colors.indigo.shade900,
-      child: Column(
-        children: [
-          CircleAvatar(backgroundImage: NetworkImage("github.com/mmehenni-netizen.png")),
-          Text("Mohamed Mehenni", style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold)),
-          Text(role),
-          Text("Flutter × ML × DL"),
-          Wrap(children: stack.map((s) => Chip(label: Text(s))).toList()),
-          Text(status),
-        ],
-      ),
-    );
-  }
-}
-```
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=640&height=40&lines=Building+mobile+apps+with+Flutter;Training+ML+and+Deep+Learning+models;Studying+LLMs+and+RAG;Interested+in+AI+Agents" alt="typing" />
 
 ![Role](https://img.shields.io/badge/Role-Mobile_Developer-1e3a8a?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-AI_%2F_ML-3b82f6?style=for-the-badge)

@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1930,50:1e3a8a,100:93c5fd&height=190&section=header&text=Mohamed%20Mehenni&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Mobile%20App%20Developer%20%7C%20ML%20%26%20DL%20%7C%20LLMs%20%26%20AI%20Agents&descSize=17&descAlignY=60" width="100%" />
-
+<img src="profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
 <img src="https://raw.githubusercontent.com/mmehenni-netizen/mmehenni-netizen/main/assets/profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
 <br/>
 

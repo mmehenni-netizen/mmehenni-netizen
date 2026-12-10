@@ -1,77 +1,83 @@
-# Mohamed Mehenni
+
 
 \<div align="center">
 
-\<a href="[https://mohamedportfolio-seven.vercel.app/](https://mohamedportfolio-seven.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
-\</a>
-\<a href="[https://github.com/mmehenni-netizen](https://github.com/mmehenni-netizen)">
-&#x20; \<img src="[https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/mohamed-mehenni-613621328/](https://www.linkedin.com/in/mohamed-mehenni-613621328/)">
-&#x20; \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
+\<sub>MOHAMED MEHENNI · FLUTTER DEVELOPER · AI/ML ENTHUSIAST\</sub>
 
-\<br/>\<br/>
+# Mohamed Mehenni
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&height=55&lines=Flutter+Developer;AI%2FML+Enthusiast;Building+Ideas+Into+Digital+Products;Exploring+the+Future+of+AI](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=750\&height=55\&lines=Flutter+Developer;AI%2FML+Enthusiast;Building+Ideas+Into+Digital+Products;Exploring+the+Future+of+AI)" alt="Typing introduction"/>
+### Building mobile experiences. Exploring intelligent systems.
 
-\<br/>
+\<p>
+&#x20; \<a href="[https://mohamedportfolio-seven.vercel.app/](https://mohamedportfolio-seven.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_PORTFOLIO-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/mohamed-mehenni-613621328/](https://www.linkedin.com/in/mohamed-mehenni-613621328/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:mehennimohamed095\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/CONTACT-334155?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT-334155?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+\</p>
 
-**Turning ideas into useful digital experiences.**
-
-\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:6366F1,100:7C3AED&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:2563EB,50:6366F1,100:7C3AED\&height=2\&section=header)" width="85%" alt=""/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&height=45&lines=Flutter+Developer;AI%2FML+Enthusiast;Tech+Content+Creator;Turning+ideas+into+digital+products](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=700\&height=45\&lines=Flutter+Developer;AI%2FML+Enthusiast;Tech+Content+Creator;Turning+ideas+into+digital+products)" alt="Typing introduction" />
 
 \</div>
 
-## `01` — About me
+---
 
-```yaml
-name: Mohamed Mehenni
-location: Algeria
-education: ESI-SBA | Computer Science | 3rd Year / 5
-role:
-  - Flutter Developer
-  - AI/ML Enthusiast
-  - Tech Content Creator
-interests:
-  - Mobile Development
-  - Machine Learning & Deep Learning
-  - Large Language Models
-  - RAG & AI Agents
-currently_learning: Building intelligent applications
-```
+\<table width="100%">
+\<tr>
+\<td width="60%" valign="top">
 
-I'm a Computer Science student and developer passionate about creating applications that solve real problems.
+## 01 / About me
 
-My main focus is **Flutter development**, while exploring the world of **Artificial Intelligence**, Machine Learning, and modern AI technologies.
+I'm **Mohamed Mehenni**, a Computer Science student at **ESI-SBA, Algeria**, currently in my third year of a five-year program.
 
-I enjoy experimenting with new technologies, building products, and sharing what I learn along the way.
+My main focus is building cross-platform applications using **Flutter and Dart**. Alongside mobile development, I'm interested in Artificial Intelligence, Machine Learning, and Deep Learning.
 
-## `02` — What I do
+I'm currently exploring **Large Language Models, RAG, and AI Agents**, with the goal of understanding how intelligent technologies can become useful real-world products.
 
-\<table>
+\</td>
+\<td width="40%" valign="top">
+
+## 02 / Quick profile
+
+|                         |                        |
+| :---------------------- | :--------------------- |
+| **Location**            | Algeria                |
+| **Education**           | ESI-SBA                |
+| **Year**                | 3rd / 5                |
+| **Main focus**          | Flutter Development    |
+| **Interests**           | AI / ML                |
+| **Currently exploring** | LLMs · RAG · AI Agents |
+
+\</td>
+\</tr>
+\</table>
+
+## 03 / What I work on
+
+\<table width="100%">
 \<tr>
 \<td width="50%" valign="top">
 
-### \<img src="[https://img.shields.io/badge/01-2563EB?style=flat-square](https://img.shields.io/badge/01-2563EB?style=flat-square)" alt="01"/> Mobile Development
+### \<img src="[https://img.shields.io/badge/01-2563EB?style=flat-square](https://img.shields.io/badge/01-2563EB?style=flat-square)" alt="01" /> Mobile development
 
-Building cross-platform applications with Flutter and Dart.
+Building cross-platform applications and practical digital products.
 
-- Mobile application architecture
-- Responsive user interfaces
+- Flutter and Dart
+- Responsive interfaces
 - API integration
-- Firebase integration
-- Real-world application workflows
+- Firebase
+- Application architecture
 
 \</td>
 \<td width="50%" valign="top">
 
-### \<img src="[https://img.shields.io/badge/02-7C3AED?style=flat-square](https://img.shields.io/badge/02-7C3AED?style=flat-square)" alt="02"/> Artificial Intelligence
+### \<img src="[https://img.shields.io/badge/02-7C3AED?style=flat-square](https://img.shields.io/badge/02-7C3AED?style=flat-square)" alt="02" /> Artificial intelligence
 
-Exploring intelligent systems and modern AI technologies.
+Exploring the technologies behind intelligent applications.
 
 - Machine Learning
 - Deep Learning
@@ -83,146 +89,138 @@ Exploring intelligent systems and modern AI technologies.
 \</tr>
 \</table>
 
-## `03` — Tech stack
+## 04 / Technology stack
 
 **Mobile development**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark](https://skillicons.dev/icons?i=flutter,dart,firebase\&theme=dark)" alt="Flutter, Dart and Firebase"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark](https://skillicons.dev/icons?i=flutter,dart,firebase\&theme=dark)" alt="Flutter, Dart and Firebase" />
 \</p>
 
-**Programming & AI**
+**Programming and AI**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark](https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv\&theme=dark)" alt="Python and AI technologies"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark](https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv\&theme=dark)" alt="Python, PyTorch, TensorFlow and OpenCV" />
 \</p>
 
 **Development tools**
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,linux\&theme=dark)" alt="Development tools"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,linux\&theme=dark)" alt="Git, GitHub, VS Code, Figma and Linux" />
 \</p>
 
 **Currently exploring**
 
 \<p>
-\<img src="[https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge](https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge)" alt="LLMs"/>
-\<img src="[https://img.shields.io/badge/RAG-6366F1?style=for-the-badge](https://img.shields.io/badge/RAG-6366F1?style=for-the-badge)" alt="RAG"/>
-\<img src="[https://img.shields.io/badge/AI_Agents-2563EB?style=for-the-badge](https://img.shields.io/badge/AI_Agents-2563EB?style=for-the-badge)" alt="AI Agents"/>
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge](https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge)" alt="LLMs" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-6366F1?style=for-the-badge](https://img.shields.io/badge/RAG-6366F1?style=for-the-badge)" alt="RAG" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_Agents-2563EB?style=for-the-badge](https://img.shields.io/badge/AI_Agents-2563EB?style=for-the-badge)" alt="AI Agents" />
 \</p>
 
-## `04` — Featured projects
+## 05 / Selected projects
 
 A selection of projects from my development journey.
 
-\<table>
+\<table width="100%">
 \<tr>
 \<td width="50%" valign="top">
 
-### 🧠 Cephalo AI
+### \<a href="[https://github.com/mmehenni-netizen/cephalo](https://github.com/mmehenni-netizen/cephalo)">Cephalo AI ↗\</a>
 
 AI-powered Flutter project focused on patient records and cephalometric analysis.
 
-**Stack:** Flutter · Dart · AI
-
-[↗ Explore repository](https://github.com/mmehenni-netizen/cephalo)
+**Focus:** Flutter · Dart · AI
 
 \</td>
 \<td width="50%" valign="top">
 
-### 🛡️ CyberLens
+### \<a href="[https://github.com/mmehenni-netizen/SecurityAppHackathon](https://github.com/mmehenni-netizen/SecurityAppHackathon)">CyberLens ↗\</a>
 
 A mobile-first cybersecurity project developed in a hackathon context.
 
-**Stack:** Flutter · Dart · Cybersecurity
-
-[↗ Explore repository](https://github.com/mmehenni-netizen/SecurityAppHackathon)
+**Focus:** Flutter · Dart · Cybersecurity
 
 \</td>
 \</tr>
 \<tr>
 \<td width="50%" valign="top">
 
-### 🍽️ Digital Menu System
+### Digital Menu System
 
 A digital restaurant menu and ordering solution with desktop and tablet applications.
 
-**Stack:** Flutter · TypeScript
+- \<a href="[https://github.com/mmehenni-netizen/menudesktopapp](https://github.com/mmehenni-netizen/menudesktopapp)">Desktop application ↗\</a>
+- \<a href="[https://github.com/mmehenni-netizen/menudigitalTabletApp](https://github.com/mmehenni-netizen/menudigitalTabletApp)">Tablet application ↗\</a>
 
-[↗ Desktop application](https://github.com/mmehenni-netizen/menudesktopapp)
+**Focus:** Desktop · Tablet · Digital ordering
 
-[↗ Tablet application](https://github.com/mmehenni-netizen/menudigitalTabletApp)
+\</td>
+\<td width="50%" valign="top">
 
-\</td> \<td width="50%" valign="top">
-
-### 🛍️ Elbess
+### Elbess
 
 A fashion marketplace project with customer and store applications.
 
-**Stack:** Flutter · Dart
+- \<a href="[https://github.com/mmehenni-netizen/ElbessProject](https://github.com/mmehenni-netizen/ElbessProject)">Customer project ↗\</a>
+- \<a href="[https://github.com/mmehenni-netizen/ElbessStore](https://github.com/mmehenni-netizen/ElbessStore)">Store application ↗\</a>
 
-[↗ Customer project](https://github.com/mmehenni-netizen/ElbessProject)
+**Focus:** Flutter · Marketplace
 
-[↗ Store application](https://github.com/mmehenni-netizen/ElbessStore)
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+### \<a href="[https://github.com/mmehenni-netizen/SharikiApp1](https://github.com/mmehenni-netizen/SharikiApp1)">Shariki ↗\</a>
 
-### 🚀 Shariki
+A platform focused on startup and investor workflows.
 
-A platform connecting startup and investor workflows.
+**Focus:** Flutter · Dart
 
-**Stack:** Flutter · Dart
+\</td>
+\<td width="50%" valign="top">
 
-[↗ Explore repository](https://github.com/mmehenni-netizen/SharikiApp1)
+### \<a href="[https://mohamedportfolio-seven.vercel.app/](https://mohamedportfolio-seven.vercel.app/)">Personal portfolio ↗\</a>
 
-\</td> \<td width="50%" valign="top">
+My personal developer portfolio, showcasing my work, projects, and development journey.
 
-### 🌐 Personal Portfolio
+- \<a href="[https://github.com/mmehenni-netizen/Mohamedportfolio](https://github.com/mmehenni-netizen/Mohamedportfolio)">Source code ↗\</a>
 
-My personal developer portfolio, showcasing my work, skills, and projects.
+**Focus:** Next.js · TypeScript
 
-**Stack:** Next.js · TypeScript
+\</td>
+\</tr>
+\</table>
 
-[↗ Visit portfolio](https://mohamedportfolio-seven.vercel.app/)
-
-[↗ Source code](https://github.com/mmehenni-netizen/Mohamedportfolio)
-
-\</td> \</tr> \</table>
-
-## `05` — GitHub analytics
+## 06 / GitHub activity
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mmehenni-netizen&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mmehenni-netizen\&theme=github_dark)" alt="GitHub statistics"/> \<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mmehenni-netizen&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mmehenni-netizen\&theme=github_dark)" alt="Repository languages"/>
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mmehenni-netizen&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mmehenni-netizen\&theme=github_dark)" alt="GitHub statistics" />
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mmehenni-netizen&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mmehenni-netizen\&theme=github_dark)" alt="Repository languages" />
 
-\<br/>\<br/>
+\<br />
 
-\<img width="90%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mmehenni-netizen&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mmehenni-netizen\&theme=github_dark)" alt="GitHub profile activity"/>
+\<img width="90%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mmehenni-netizen&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mmehenni-netizen\&theme=github_dark)" alt="GitHub profile activity" />
 
-\<br/>\<br/>
+\<br />
 
-\<img src="[https://streak-stats.demolab.com?user=mmehenni-netizen&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=60A5FA&currStreakLabel=60A5FA](https://streak-stats.demolab.com?user=mmehenni-netizen\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=7C3AED\&fire=60A5FA\&currStreakLabel=60A5FA)" alt="GitHub contribution streak"/>
+\<img src="[https://streak-stats.demolab.com?user=mmehenni-netizen&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=60A5FA&currStreakLabel=60A5FA](https://streak-stats.demolab.com?user=mmehenni-netizen\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=7C3AED\&fire=60A5FA\&currStreakLabel=60A5FA)" alt="GitHub contribution streak" />
 
 \</div>
 
-## `06` — Let's connect
+## 07 / Let's connect
 
 \<div align="center">
 
-**Have an interesting idea or project? Let's connect.**
+**Interested in collaborating or discussing technology? Feel free to reach out.**
 
-\<br/>
+\<p>   \<a href="[https://mohamedportfolio-seven.vercel.app/](https://mohamedportfolio-seven.vercel.app/)">Portfolio\</a>   \&nbsp;·\&nbsp;   \<a href="[https://www.linkedin.com/in/mohamed-mehenni-613621328/](https://www.linkedin.com/in/mohamed-mehenni-613621328/)">LinkedIn\</a>   \&nbsp;·\&nbsp;   \<a href="mailto\:mehennimohamed095\@gmail.com">Email\</a>   \&nbsp;·\&nbsp;   \<a href="[https://github.com/mmehenni-netizen](https://github.com/mmehenni-netizen)">GitHub\</a> \</p>
 
-\<a href="[https://mohamedportfolio-seven.vercel.app/](https://mohamedportfolio-seven.vercel.app/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/> \</a> \<a href="[https://www.linkedin.com/in/mohamed-mehenni-613621328/](https://www.linkedin.com/in/mohamed-mehenni-613621328/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-Let](https://img.shields.io/badge/LINKEDIN-Let)'s%20Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> \</a> \<a href="mailto\:mehennimohamed095\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-Get%20in%20Touch-334155?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Get%20in%20Touch-334155?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:6366F1,100:7C3AED&height=2&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:2563EB,50:6366F1,100:7C3AED\&height=2\&section=footer)" width="85%" alt=""/>
-
-\<br/>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:6366F1,100:7C3AED&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:2563EB,50:6366F1,100:7C3AED\&height=3\&section=footer)" width="85%" alt="" />
 
 \<sub>Designed with curiosity. Built with code. Driven by innovation.\</sub>
 
-**Thanks for visiting my profile!** ✨
+**Thanks for visiting my profile.**
 
 \</div>

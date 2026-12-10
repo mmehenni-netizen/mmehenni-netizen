@@ -2,224 +2,180 @@
 
 <img src="profile-card.svg" width="800" alt="Mohamed Mehenni profile card" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=640&height=40&lines=Building+mobile+apps+with+Flutter;Training+ML+and+Deep+Learning+models;Studying+LLMs+and+RAG;Interested+in+AI+Agents" alt="typing" />
+<br />
 
-![Role](https://img.shields.io/badge/Role-Mobile_Developer-1e3a8a?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-AI_%2F_ML-3b82f6?style=for-the-badge)
-![Mindset](https://img.shields.io/badge/Mindset-Build_%2B_Learn-0a1930?style=for-the-badge)
-![Location](https://img.shields.io/badge/Algeria-DZ-93c5fd?style=for-the-badge&labelColor=1b1b2f)
+<a href="https://mohamedportfolio-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white&labelColor=2563EB" alt="Portfolio" /></a>
+<a href="https://github.com/mmehenni-netizen"><img src="https://img.shields.io/badge/GitHub-mmehenni--netizen-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=7C3AED" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/mohamed-mehenni-613621328/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2563EB" alt="LinkedIn" /></a>
 
-<br/>
+<br /><br />
 
-<a href="https://github.com/mmehenni-netizen"><img src="https://img.shields.io/badge/GitHub-mmehenni--netizen-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-1e3a8a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=mmehenni-netizen&label=Profile%20views&color=1e3a8a&style=flat-square" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3200&pause=900&color=60A5FA&center=true&vCenter=true&width=760&height=42&lines=Building+mobile+experiences+with+Flutter;Exploring+machine+learning+and+deep+learning;Studying+LLMs%2C+RAG%2C+and+AI+agents;Sharing+what+I+learn+through+tech+content" alt="Mohamed Mehenni introduction" />
 
 </div>
 
----
+<br />
 
-## ✦ About Me
+## Mohamed Mehenni
 
-I'm a **Mobile App Developer** and Computer Science student in Algeria. I build with Flutter and know **Machine Learning and Deep Learning**. Right now I'm studying **LLMs and RAG**, and I'm interested in **AI agents**.
+I&apos;m a **Flutter Developer**, **AI/ML Enthusiast &#129302;**, and **Tech Content Creator &#127909;** from Algeria. I build mobile applications with Flutter and Dart, have knowledge of Machine Learning and Deep Learning, and am currently studying **LLMs**, **RAG**, and **AI Agents**.
 
-```js
-// hello, world
-const mohamed = {
-  role: "Mobile App Developer",
-  location: "Algeria",
-  studying: "Computer Science",
+I&apos;m a third-year Computer Science student at **ESI-SBA** &mdash; 3rd year of a 5-year program &mdash; focused on building useful products while learning in public.
 
-  building: [
-    "Flutter Mobile Apps",
-    "Machine Learning & Deep Learning Models",
-    "AI-powered Apps"
-  ],
+<div align="center">
 
-  knows: ["Machine Learning", "Deep Learning"],
+`Flutter Developer` &middot; `AI/ML Enthusiast` &middot; `Tech Content Creator` &middot; `ESI-SBA`
 
-  learningNow: [
-    "LLMs",
-    "RAG"
-  ],
+</div>
 
-  interestedIn: ["AI Agents"],
-
-  tech: {
-    mobile: ["Flutter", "Dart", "Firebase"],
-    ai:     ["Python", "PyTorch", "TensorFlow"]
-  },
-
-  goal: "Build intelligent apps that solve real problems"
-};
-
-// always learning, building, experimenting
-```
-
----
-
-## 📱 Flutter × 🤖 AI
-
-<table>
-  <tr><td><b>What I build</b></td><td>Cross-platform mobile apps with clean, fast UI</td></tr>
-  <tr><td><b>What I add</b></td><td>AI features: machine learning, deep learning and computer vision</td></tr>
-  <tr><td><b>Exploring</b></td><td>LLMs and RAG, with a growing interest in AI agents</td></tr>
-  <tr><td><b>Goal</b></td><td>Intelligent apps that solve real problems</td></tr>
-</table>
-
-```dart
-// Where Flutter meets AI
-Future<String> predict(File image) async {
-  final result = await model.run(image);
-  return result.label;
-}
-```
-
----
-
-## 🛠️ Tech Stack
-
-### 📱 Mobile Development
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio&theme=dark" />
-</p>
-
-### 🤖 Machine Learning & Deep Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,numpy,pandas,opencv&theme=dark" />
-</p>
-
-### 🔭 Currently Exploring
-<p>
-  <img src="https://img.shields.io/badge/LLMs-1e3a8a?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-3b82f6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents_(interested)-0a1930?style=for-the-badge" />
-</p>
-
-### 🔧 Tools & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux&theme=dark" />
-</p>
-
----
-
-## 🚀 Featured Projects
+## What I&apos;m building toward
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### 🦷 Cephalo AI
-**Orthodontic AI Analysis** · *Kodikos Hackathon*
+### Mobile products
 
-AI-powered software that analyzes lateral cephalometric radiographs and detects landmarks.
-
-- 🩻 Radiograph analysis
-- 🎯 Landmark detection with AI
-- 📊 Orthodontic reports
-- 🔄 Upload → Analyze → Review → Save
-
-![CV](https://img.shields.io/badge/Computer_Vision-1e3a8a?style=flat-square)
-![DL](https://img.shields.io/badge/Deep_Learning-3b82f6?style=flat-square)
-![Medical](https://img.shields.io/badge/Medical_AI-0a1930?style=flat-square)
+Cross-platform mobile experiences with Flutter and Dart, with a focus on clear interfaces and practical workflows.
 
     </td>
     <td width="50%" valign="top">
 
-### 🔐 CyberLens
-**Cybersecurity Platform** · *Hackathon*
+### Intelligent systems
 
-A mobile-first platform that makes cybersecurity visibility easy for non-technical users.
+Applying Machine Learning and Deep Learning ideas to real products, while building familiarity with LLMs, RAG, and AI Agents.
 
-- 🔍 Simplifies security information
-- 📊 Clear visual insights
-- 📱 Accessible mobile experience
+    </td>
+  </tr>
+</table>
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Security](https://img.shields.io/badge/Cybersecurity-1e3a8a?style=flat-square)
+## Technology
+
+### Core knowledge
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Machine_Learning-2563EB?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Deep_Learning-4F46E5?style=for-the-badge" alt="Deep Learning" />
+</p>
+
+### Currently studying
+
+<p>
+  <img src="https://img.shields.io/badge/LLMs-7C3AED?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI_Agents-5B21B6?style=for-the-badge" alt="AI Agents" />
+</p>
+
+### Tools and supporting technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase,python,pytorch,tensorflow,opencv,git,github,vscode,figma,linux&theme=dark" alt="Supporting technologies" />
+</p>
+
+## Selected work
+
+These projects are linked to public repositories on my GitHub profile.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### [Cephalo AI](https://github.com/mmehenni-netizen/cephalo)
+
+AI-powered Flutter software for patient records and cephalometric analysis.
+
+`Dart` &middot; `Flutter` &middot; `Medical AI`
+
+    </td>
+    <td width="50%" valign="top">
+
+### [CyberLens](https://github.com/mmehenni-netizen/SecurityAppHackathon)
+
+A mobile-first cybersecurity platform designed to make security information easier to understand.
+
+`Dart` &middot; `Flutter` &middot; `Cybersecurity`
 
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### 🛍️ Elbess
-**Local Fashion Marketplace**
+### [Digital Menu System](https://github.com/mmehenni-netizen/menudesktopapp)
 
-A multi-store clothing platform connecting local businesses with customers in Algeria.
+A restaurant ordering and menu solution with separate desktop and tablet repositories.
 
-- 🛒 Customer app for local stores
-- 📊 Seller dashboard
-- 👗 Virtual try-on concept
-- 🤝 Promotes local commerce
+**Repositories:** [Desktop App](https://github.com/mmehenni-netizen/menudesktopapp) &middot; [Tablet App](https://github.com/mmehenni-netizen/menudigitalTabletApp)
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+`TypeScript` &middot; `Dart` &middot; `Restaurant software`
 
     </td>
     <td width="50%" valign="top">
 
-### 🍽️ Digital Menu System
-**Restaurant Menu Solution**
+### [Elbess](https://github.com/mmehenni-netizen/ElbessProject)
 
-Modernizes restaurant menu management and customer experience.
+A local fashion marketplace made up of customer and store applications.
 
-- 📱 Digital menu access
-- 🍔 Organized categories
-- ⚡ Simpler than paper menus
+**Repositories:** [Elbess Project](https://github.com/mmehenni-netizen/ElbessProject) &middot; [Elbess Store](https://github.com/mmehenni-netizen/ElbessStore)
 
-![Mobile](https://img.shields.io/badge/Mobile_Development-1e3a8a?style=flat-square)
-![Digital](https://img.shields.io/badge/Digital_Solutions-3b82f6?style=flat-square)
+`Dart` &middot; `Flutter` &middot; `Marketplace`
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### [Shariki](https://github.com/mmehenni-netizen/SharikiApp1)
+
+A startup and investor platform with user and administration flows.
+
+`Dart` &middot; `Flutter` &middot; `Startup platform`
+
+    </td>
+    <td width="50%" valign="top">
+
+### [Portfolio](https://mohamedportfolio-seven.vercel.app/)
+
+My personal portfolio: a Next.js experience for mobile development, projects, and ongoing learning.
+
+[View source](https://github.com/mmehenni-netizen/mohamedportfolio)
+
+`Next.js` &middot; `TypeScript` &middot; `Motion`
 
     </td>
   </tr>
 </table>
 
----
+## GitHub activity
 
-## 🧠 Currently Learning
-
-| Area | Topics |
-| :-- | :-- |
-| 💬 LLMs | Tokenization, Embeddings, Transformers |
-| 🔎 RAG | Keyword Search, BM25, Embedding Models, Retrieval |
-| 🤖 AI Agents *(interested)* | Agent Architecture, Tool Calling, Workflows |
-
----
-
-## 🎯 Goals
-
-- [ ] Become a skilled **AI Engineer**
-- [ ] Build practical **LLM-powered applications**
-- [ ] Develop and deploy intelligent **AI Agents**
-- [ ] Combine **Machine Learning** with real-world apps
-- [ ] Build impactful products and contribute to **open source**
-
----
-
-## 📊 GitHub Stats
+The cards below are generated from my public GitHub activity.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mmehenni-netizen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=93c5fd&text_color=dbeafe" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmehenni-netizen&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b82f6&text_color=dbeafe" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mmehenni-netizen&theme=github_dark" alt="Mohamed's GitHub statistics" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mmehenni-netizen&theme=github_dark" alt="Repository languages" />
 
-<br/><br/>
+<br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mmehenni-netizen&theme=tokyonight&hide_border=true&background=0d1117&ring=3b82f6&fire=93c5fd&currStreakLabel=dbeafe" />
+<img src="https://streak-stats.demolab.com?user=mmehenni-netizen&hide_border=true&background=0D1117&ring=7C3AED&fire=60A5FA&currStreakLabel=CBD5E1&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak" />
 
-<br/>
+<br /><br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=mmehenni-netizen&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mmehenni-netizen&theme=github_dark" alt="GitHub contribution activity" />
 
 </div>
 
----
+## Connect
 
 <div align="center">
 
-*"From building mobile applications to exploring intelligent systems — always learning, building, and experimenting."*
+<a href="https://mohamedportfolio-seven.vercel.app/"><img src="https://img.shields.io/badge/Explore_my_portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" /></a>
+<a href="https://www.linkedin.com/in/mohamed-mehenni-613621328/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mehennimohamed095@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br /><br />
+
+<sub>Building mobile experiences. Exploring intelligent systems. Sharing the process.</sub>
 
 </div>
